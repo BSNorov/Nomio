@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.5s;
+    padding: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+    margin: 15px 0;
+    color: #555555;
+}
+
+.traffic-light {
+    background-color: #222222;
+    width: 140px;
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.light {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    opacity: 0.2;
+    transition: 0.5s;
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: lime;
+}
+
+.light.active {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.red.active {
+    box-shadow: 0 0 30px red;
+}
+
+.yellow.active {
+    box-shadow: 0 0 30px yellow;
+}
+
+.green.active {
+    box-shadow: 0 0 30px lime;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+#width {
+    background-color: #eeeeee;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* Планшеты */
+
+@media (max-width: 900px) {
+    body {
+        background-color: yellow;
+    }
+}
+
+/* Смартфоны */
+
+@media (max-width: 500px) {
+    body {
+        background-color: red;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .light {
+        width: 70px;
+        height: 70px;
+    }
+
+    .traffic-light {
+        width: 110px;
+    }
+}
